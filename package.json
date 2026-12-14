@@ -1,0 +1,47 @@
+{
+  "name": "dsh-futures-tq",
+  "displayName": "期货行情（TqSdk）",
+  "description": "在天勤 TqSdk 之上做期货面板：模拟/实盘账户登录、实时报价、持仓与资金、可缩放 K 线图（MA5/10/20/60 + 成交量）。未登录时回落新浪公共行情，开箱即可看盘。",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.10.0",
+    "dsh": ">=0.1.5-rc.1 <0.3.0"
+  },
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "python",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "futures",
+    "tqsdk",
+    "kline"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  }
+}
