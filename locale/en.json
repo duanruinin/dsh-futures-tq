@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Futures (TqSdk)",
+    "description": "A futures panel in the sidebar: simulated or live account login, live quotes, positions and margin, plus a zoomable, draggable candlestick chart (MA5/10/20/60 and volume). Falls back to Sina public quotes until you sign in, then switches to TqSdk realtime data."
+  }
+}

@@ -1,0 +1,11 @@
+# 期货行情面板（TqSdk）。
+#
+# python：装有 tqsdk 的解释器；不填时插件会依次尝试
+#   config.python → 环境变量 DSH_FUTURES_PYTHON → <cwd>/.venv → 系统 python。
+# 想换解释器，改这一行即可（也可用 DSH_FUTURES_PYTHON 覆盖）。
+- insert:
+    - id: futures-tq
+      name: dsh-futures-tq
+      config:
+        python: "C:/Users/Administrator/Documents/deepseek-harness/default-workspace/.venv/Scripts/python.exe"
+        workDir: "C:/Users/Administrator/Documents/deepseek-harness/default-workspace"
