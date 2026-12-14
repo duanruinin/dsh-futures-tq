@@ -1,0 +1,15 @@
+# Python 的运行期产物
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 天勤登录态 / sidecar 运行目录（含账号缓存与日志，绝不入库）
+var/
+.tqsdk/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
